@@ -19,12 +19,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Ghulam-Mustafa-Keerio/Autonomus-Analyst.git"
+    "url": "https://github.com/Ghulam-Mustafa-Keerio/Hybird-Autonoums-Data-Science-AAgent.git"
   },
   "bugs": {
-    "url": "https://github.com/Ghulam-Mustafa-Keerio/Autonomus-Analyst/issues"
+    "url": "https://github.com/Ghulam-Mustafa-Keerio/Hybird-Autonoums-Data-Science-AAgent/issues"
   },
-  "homepage": "https://github.com/Ghulam-Mustafa-Keerio/Autonomus-Analyst#readme",
+  "homepage": "https://github.com/Ghulam-Mustafa-Keerio/Hybird-Autonoums-Data-Science-AAgent#readme",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack -p 9002",
@@ -34,8 +34,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "type-check": "tsc --noEmit",
-    "test": "jest"
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "@genkit-ai/googleai": "^1.8.0",
@@ -68,7 +67,7 @@
     "firebase": "^11.8.1",
     "genkit": "^1.8.0",
     "lucide-react": "^0.475.0",
-    "next": "15.2.3",
+    "next": "^15.5.12",
     "patch-package": "^8.0.0",
     "react": "^18.3.1",
     "react-day-picker": "^8.10.1",
